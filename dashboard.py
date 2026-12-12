@@ -4,8 +4,8 @@ import sqlite3
 import pandas as pd
 import matplotlib.pyplot as plt
 import requests
-from database import insert_weather
-
+from database import create_table, insert_weather
+create_table()
 def add_new_city(city):
 
     # Find city coordinates
